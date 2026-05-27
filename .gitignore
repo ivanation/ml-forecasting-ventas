@@ -1,0 +1,6 @@
+# Ignorar todos los archivos y carpetas del proyecto
+*
+
+# Excepto este archivo .gitignore y el notebook de forecasting
+!.gitignore
+!forecasting_ventas.ipynb
